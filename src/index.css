@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --secondary: 240 4.8% 95.9%;
+    --accent: 240 4.8% 95.9%;
+    --radius: 0.5rem;
+  }
+  .minecraft {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 98%;
+    --primary: 142 70% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 25 30% 15%;
+    --accent: 199 89% 48%;
+    --border: 0 0% 15%;
+    --radius: 0px;
+    --sidebar-background: 0 0% 2%;
+    --sidebar-border: 0 0% 10%;
+  }
+  .minecraft * {
+    font-family: 'Inter', sans-serif;
+    border-radius: 0 !important;
+  }
+  .minecraft .rounded-xl, 
+  .minecraft .rounded-2xl,
+  .minecraft .rounded-3xl {
+    border-radius: 0 !important;
+  }
+}
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #27272a;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
